@@ -25,7 +25,7 @@
     "@aws-sdk/lib-dynamodb": "^3.1175.0",
     "@sentry/react": "^11.17.0",
     "aws-amplify": "^6.22.2",
-    "i18next": "^26.4.2",
+    "i18next": "^27.2.10",
     "i18next-browser-languagedetector": "^8.2.1",
     "jspdf": "^4.2.1",
     "leaflet": "^1.9.4",
